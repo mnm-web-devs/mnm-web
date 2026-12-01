@@ -32,11 +32,11 @@
   if (header) {
     header.outerHTML = `
   <header class="nav">
-    <a class="brand" href="index.html" aria-label="MNM home">
-      <img src="assets/logo-dark.webp" alt="MNM" width="47" height="46" />
+    <a class="brand" href="/" aria-label="MNM home">
+<img src="assets/logo-dark.webp" alt="MediNeuroMatics (MNM) logo" width="47" height="46" />
     </a>
     <nav class="nav-links" aria-label="Main">
-      <a href="index.html"${is("index.html")}>Home</a>
+      <a href="/"${is("index.html")}>Home</a>
       <div class="dd">
         <button class="dd-btn" type="button" aria-expanded="false" aria-haspopup="true">Tracks ${chevron}</button>
         <div class="dd-menu" role="menu">
@@ -57,7 +57,7 @@
     <button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
   </header>
   <div class="mobile-menu" aria-hidden="true">
-    <a href="index.html">Home</a>
+   <a href="/">Home</a>
     ${tracks.map(([href, t, , c]) => `<a href="${href}" style="--c:${c}">${t}</a>`).join("")}
     <div class="mobile-group">
       <button class="mobile-group-btn" type="button" aria-expanded="false" aria-controls="mobile-interactives">Interactives ${chevron}</button>
@@ -76,7 +76,7 @@
   <footer class="footer">
     <div class="wrap footer-top">
       <div>
-        <img class="footer-logo" src="assets/logo-dark.webp" alt="MNM — Medicine, Neuroscience, Mathematics" width="130" height="127" />
+        <img class="footer-logo" src="assets/logo-dark.webp" alt="MediNeuroMatics (MNM) logo" width="130" height="127" />
         <p><b>MediNeuroMatics (MNM)</b><br />Medicine · Neuroscience · Mathematics.<br />A YIMO-affiliated STEM initiative.</p>
       </div>
       <nav class="footer-cols" aria-label="Footer">
