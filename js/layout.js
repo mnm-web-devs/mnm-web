@@ -88,8 +88,17 @@
       </nav>
     </div>
     <div class="footer-word" aria-hidden="true">MNM</div>
-    <p class="wrap small">© ${new Date().getFullYear()} MediNeuroMatics (MNM). Made by students.</p>
-  </footer>`;
+
+<p class="wrap small">
+  © ${new Date().getFullYear()} MediNeuroMatics (MNM). Made by students.
+</p>
+
+<p class="wrap small">
+  MNM is fiscally sponsored by The Hack Foundation (d.b.a. Hack Club),
+  a 501(c)(3) nonprofit organization (EIN: 81-2908499).
+  Contributions made through our HCB donation page are tax-deductible
+  to the fullest extent of the law.
+</p>
   }
 
   async function refreshMeAvatar() {
