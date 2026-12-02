@@ -82,31 +82,46 @@
 
   <div id="site-header"></div>
 
-  <main>   
+  
 <!-- HERO -->
-<section class="hero wrap" id="top">
+<section class="hero wrap" id="top" aria-labelledby="hero-title">
 
   <div class="hero-copy">
 
-    <p class="eyebrow fade-up">
-      MediNeuroMatics (MNM) · YIMO-affiliated STEM initiative
-    </p>
+    <div class="hero-intro fade-up">
+      <span class="hero-kicker">
+        <span class="hero-kicker-dot"></span>
+        MEDINEUROMATICS
+      </span>
+      <span class="hero-affiliation">
+        YIMO-affiliated STEM initiative
+      </span>
+    </div>
 
     <p class="eyebrow fade-up">
-      A free STEM community for high school students
+      A FREE STEM COMMUNITY FOR HIGH SCHOOL STUDENTS
     </p>
 
-    <p class="lead fade-up">
-      A student community for curious minds who want to go beyond the textbook:
-      learning together, competing, doing real research and building projects
-      across three sciences.
+    <h1 class="hero-title split" id="hero-title">
+      <span class="grad">MNM</span>
+      <span class="hero-title-period">.</span>
+    </h1>
+
+    <p class="hero-subtitle fade-up">
+      Medicine. Neuroscience. Mathematics.
+    </p>
+
+    <p class="lead hero-description fade-up">
+      A student community for curious minds who want to go beyond
+      the textbook: learning together, competing, doing real research
+      and building projects across three sciences.
     </p>
 
     <ul class="badges fade-up" aria-label="Quick facts">
-      <li><span>🎓</span> Free for students</li>
-      <li><span>🌍</span> Online, worldwide</li>
-      <li><span>🧑‍🤝‍🧑</span> For school students</li>
-      <li><span>✨</span> No experience needed</li>
+      <li><span aria-hidden="true">✦</span> Free for students</li>
+      <li><span aria-hidden="true">◎</span> Online, worldwide</li>
+      <li><span aria-hidden="true">⌘</span> For school students</li>
+      <li><span aria-hidden="true">↗</span> No experience needed</li>
     </ul>
 
     <div class="cta-row fade-up">
@@ -114,19 +129,30 @@
         <span>Join MNM <b aria-hidden="true">→</b></span>
       </a>
 
-      <a class="btn btn-ghost magnetic" href="#story" data-scroll>
-        <span>Explore</span>
+      <a class="btn btn-ghost magnetic"
+         href="#story"
+         data-scroll>
+        <span>Explore MNM <b aria-hidden="true">↓</b></span>
       </a>
+    </div>
+
+    <div class="hero-bottom fade-up">
+      <span class="hero-bottom-line"></span>
+      <span>THREE DISCIPLINES. ONE COMMUNITY.</span>
     </div>
 
   </div>
 
-  <a class="scroll-hint" href="#story" data-scroll aria-label="Scroll down">
-    <span></span>Scroll
-  </a
-    
-</section>
+  <a class="scroll-hint"
+     href="#story"
+     data-scroll
+     aria-label="Scroll down to explore MNM">
+    <span></span>
+    Scroll to explore
+  </a>
 
+</section>
+<!-- END HERO -->
 
     <!-- STORY (pinned, particles morph) -->
     <section class="story" id="story">
