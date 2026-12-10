@@ -71,7 +71,9 @@ code { font-family: ui-monospace, monospace; background: rgba(255,255,255,.08); 
 /* split words */
 .split .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
 .split .wi { display: inline-block; }
-
+.hero-title .w {
+  overflow: visible;
+}
 /* ---------- buttons ---------- */
 .btn {
   position: relative; display: inline-flex; align-items: center; justify-content: center;
