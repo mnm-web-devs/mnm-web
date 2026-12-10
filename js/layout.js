@@ -99,6 +99,7 @@
   Contributions made through our HCB donation page are tax-deductible
   to the fullest extent of the law.
 </p>
+  </footer>`;
   }
 
   async function refreshMeAvatar() {
