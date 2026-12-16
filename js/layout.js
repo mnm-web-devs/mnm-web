@@ -9,9 +9,10 @@
   ];
   const about = [
     ["about.html", "About MNM", "Who we are and what we believe", "var(--teal-hi)", "i"],
-    ["honor.html", "Wall of Honor", "Partners, speakers and volunteers", "#ffd27a", "★"],
-    ["workshops.html", "Workshops", "Free live sessions with MNM", "var(--purple-hi)", "◷"],
-    ["sponsor.html", "Sponsor &amp; partner", "Support students with us", "var(--mint)", "♥"],
+    ["partners.html", "Official partners", "Organisations we partner with", "#4f8cff", "◆"],
+    ["scholars.html", "Professors &amp; scholars", "Researchers who trusted MNM", "var(--purple-hi)", "✦"],
+    ["sponsors.html", "Sponsors", "Who funds free STEM learning", "#d8b04a", "★"],
+    ["workshops.html", "Workshops", "Free live sessions with MNM", "var(--mint)", "◷"],
   ];
   const lab = ["neuron.html", "Neuron Lab", "Fire a real neuron, interactive", "#ffd27a", "⚡"];
   const chevron = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
@@ -96,15 +97,15 @@
       <nav class="footer-cols" aria-label="Footer">
         <div><b>Tracks</b>${tracks.map(([h, t]) => `<a href="${h}">${t}</a>`).join("")}</div>
         <div><b>Learn</b><a href="hub.html">Opportunities</a><a href="workshops.html">Workshops</a><a href="neuron.html">Neuron Lab</a></div>
-        <div><b>MNM</b><a href="about.html">About</a><a href="honor.html">Wall of Honor</a><a href="join.html">Join</a></div>
-        <div><b>Support</b><a href="sponsor.html">Sponsor &amp; partner</a><a href="sponsor.html?type=volunteer#contact">Volunteer</a></div>
+        <div><b>MNM</b><a href="about.html">About</a><a href="partners.html">Official partners</a><a href="scholars.html">Professors &amp; scholars</a><a href="join.html">Join</a></div>
+        <div><b>Support</b><a href="sponsors.html">Our sponsors</a><a href="sponsor.html">Sponsor &amp; partner</a><a href="sponsor.html?type=volunteer#contact">Volunteer</a></div>
         <div><b>Community</b><a data-link="discord">Discord</a><a data-link="email">Email us</a></div>
       </nav>
     </div>
     <div class="footer-word" aria-hidden="true">MNM</div>
     <div class="wrap footer-bottom">
       <span>© ${new Date().getFullYear()} MediNeuroMatics (MNM). Made by students, for students.</span>
-      <nav aria-label="Legal"><a href="privacy.html">Privacy</a><a href="honor.html">Wall of Honor</a><a href="sponsor.html#contact">Contact</a></nav>
+      <nav aria-label="Legal"><a href="privacy.html">Privacy</a><a href="partners.html">Partners</a><a href="sponsor.html#contact">Contact</a></nav>
     </div>
     <p class="wrap small footer-legal">MNM is fiscally sponsored by The Hack Foundation (d.b.a. Hack Club), a 501(c)(3) nonprofit organization (EIN: 81-2908499). Contributions made through our HCB donation page are tax-deductible to the fullest extent of the law.</p>
   </footer>`;

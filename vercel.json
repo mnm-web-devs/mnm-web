@@ -55,6 +55,11 @@
       "source": "/index.html",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/honor.html",
+      "destination": "/partners.html",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -77,10 +82,6 @@
     {
       "source": "/workshops",
       "destination": "/workshops.html"
-    },
-    {
-      "source": "/honor",
-      "destination": "/honor.html"
     },
     {
       "source": "/neuron",
@@ -109,6 +110,18 @@
     {
       "source": "/track-mathematics",
       "destination": "/track-mathematics.html"
+    },
+    {
+      "source": "/partners",
+      "destination": "/partners.html"
+    },
+    {
+      "source": "/scholars",
+      "destination": "/scholars.html"
+    },
+    {
+      "source": "/sponsors",
+      "destination": "/sponsors.html"
     }
   ]
 }
