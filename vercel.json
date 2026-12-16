@@ -56,5 +56,59 @@
       "destination": "/",
       "permanent": true
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/hub",
+      "destination": "/hub.html"
+    },
+    {
+      "source": "/join",
+      "destination": "/join.html"
+    },
+    {
+      "source": "/sponsor",
+      "destination": "/sponsor.html"
+    },
+    {
+      "source": "/workshops",
+      "destination": "/workshops.html"
+    },
+    {
+      "source": "/honor",
+      "destination": "/honor.html"
+    },
+    {
+      "source": "/neuron",
+      "destination": "/neuron.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/login",
+      "destination": "/login.html"
+    },
+    {
+      "source": "/dashboard",
+      "destination": "/dashboard.html"
+    },
+    {
+      "source": "/track-medicine",
+      "destination": "/track-medicine.html"
+    },
+    {
+      "source": "/track-neuroscience",
+      "destination": "/track-neuroscience.html"
+    },
+    {
+      "source": "/track-mathematics",
+      "destination": "/track-mathematics.html"
+    }
   ]
 }
