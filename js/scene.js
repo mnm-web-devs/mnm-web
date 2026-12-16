@@ -226,6 +226,7 @@ async function init() {
 
   /* ---------- state driven from outside ---------- */
   const SCALE = mobile ? 0.8 : +(document.body.dataset.scale || 1);
+  const OFFSET_Y = mobile ? 0 : +(document.body.dataset.y || 0); // lift the shape into the hero on short pages
   let target = 0, current = 0, pair = 0, offsetX = 0, offsetTarget = 0;
   const mouse = new THREE.Vector2(9, 9), tilt = new THREE.Vector2(), ZERO = new THREE.Vector2();
   const ray = new THREE.Raycaster(), plane = new THREE.Plane(new THREE.Vector3(0, 0, 1), 0), hit = new THREE.Vector3();
@@ -281,6 +282,7 @@ async function init() {
     offsetX += (offsetTarget - offsetX) * Math.min(1, dt * 3);
     tilt.lerp(mouse.x > 5 ? ZERO : mouse, Math.min(1, dt * 2));
     group.position.x = offsetX;
+    group.position.y = OFFSET_Y;
     group.scale.setScalar(SCALE);
     group.rotation.y = (reduce ? 0 : Math.sin(time * 0.25) * 0.35) + tilt.x * 0.35;
     group.rotation.x = -tilt.y * 0.2;

@@ -55,7 +55,7 @@
   }
 
   /* ---------- 3D bridge (scene.js loads as a module, maybe later, maybe never) ---------- */
-  const OFFSETS = { home: 2.1, join: 3.3, hub: 3.3, about: 3.2, track: 3.1 };
+  const OFFSETS = { home: 2.1, join: 3.4, hub: 3.3, about: 3.2, track: 3.1, workshops: 3.4, honor: 3.9, partners: 3.9, scholars: 3.6, sponsors: 3.8 };
   const BASE = OFFSETS[page] ?? 2.4;
   const want = { p: 0, x: 0 };
   const push = () => { if (window.MNM3D) { MNM3D.setProgress(want.p); MNM3D.setOffset(want.x); } };

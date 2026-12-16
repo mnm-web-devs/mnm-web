@@ -7,6 +7,13 @@
     ["track-medicine.html", "Medicine", "The body, disease and care", "var(--teal-hi)", "✚"],
     ["track-mathematics.html", "Mathematics", "The language of science", "var(--mint)", "π"],
   ];
+  const about = [
+    ["about.html", "About MNM", "Who we are and what we believe", "var(--teal-hi)", "i"],
+    ["partners.html", "Official partners", "Organisations we partner with", "#4f8cff", "◆"],
+    ["scholars.html", "Professors &amp; scholars", "Researchers who trusted MNM", "var(--purple-hi)", "✦"],
+    ["sponsors.html", "Sponsors", "Who funds free STEM learning", "#d8b04a", "★"],
+    ["workshops.html", "Workshops", "Free live sessions with MNM", "var(--mint)", "◷"],
+  ];
   const lab = ["neuron.html", "Neuron Lab", "Fire a real neuron, interactive", "#ffd27a", "⚡"];
   const chevron = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
 
@@ -50,7 +57,12 @@
         </div>
       </div>
       <a href="hub.html"${is("hub.html")}>Opportunities</a>
-      <a href="about.html"${is("about.html")}>About</a>
+      <div class="dd">
+        <button class="dd-btn" type="button" aria-expanded="false" aria-haspopup="true">About ${chevron}</button>
+        <div class="dd-menu" role="menu">
+          ${about.map(([href, t, s, c, g]) => `<a role="menuitem" href="${href}"${is(href)} style="--c:${c}"><i aria-hidden="true">${g}</i><span><b>${t}</b><small>${s}</small></span></a>`).join("")}
+        </div>
+      </div>
       ${me ? `<a class="btn btn-sm magnetic" href="dashboard.html"><span>Dashboard</span></a>${meChip}` : `<a href="login.html"${is("login.html")}>Sign in</a>
       <a class="btn btn-sm magnetic" href="join.html"${is("join.html")}><span>Join MNM</span></a>`}
     </nav>
@@ -64,7 +76,10 @@
       <div class="mobile-submenu" id="mobile-interactives" hidden><a href="${lab[0]}" style="--c:${lab[3]}">${lab[1]}</a></div>
     </div>
     <a href="hub.html">Opportunities</a>
-    <a href="about.html">About</a>
+    <div class="mobile-group">
+      <button class="mobile-group-btn" type="button" aria-expanded="false" aria-controls="mobile-about">About ${chevron}</button>
+      <div class="mobile-submenu" id="mobile-about" hidden>${about.map(([h, t, , c]) => `<a href="${h}" style="--c:${c}">${t}</a>`).join("")}</div>
+    </div>
     ${me ? `<a class="btn" href="dashboard.html"><span>My dashboard →</span></a>` : `<a href="login.html">Sign in</a>
     <a class="btn" href="join.html"><span>Join MNM →</span></a>`}
   </div>`;
@@ -76,29 +91,23 @@
   <footer class="footer">
     <div class="wrap footer-top">
       <div>
-        <img class="footer-logo" src="assets/logo-dark.webp" alt="MediNeuroMatics (MNM) logo" width="130" height="127" />
-        <p><b>MediNeuroMatics (MNM)</b><br />Medicine · Neuroscience · Mathematics.<br />A YIMO-affiliated STEM initiative.</p>
+        <img class="footer-logo" src="assets/logo-dark.webp" alt="MediNeuroMatics (MNM) logo" width="84" height="82" loading="lazy" decoding="async" />
+        <p><b>MediNeuroMatics (MNM)</b><span class="footer-brand-sub">International Student STEM Community</span><span class="footer-brand-sub">Medicine · Neuroscience · Mathematics</span><span class="footer-brand-sub">A YIMO-affiliated STEM initiative</span></p>
       </div>
       <nav class="footer-cols" aria-label="Footer">
         <div><b>Tracks</b>${tracks.map(([h, t]) => `<a href="${h}">${t}</a>`).join("")}</div>
-        <div><b>Interactives</b><a href="neuron.html">Neuron Lab</a></div>
-        <div><b>MNM</b><a href="hub.html">Opportunities</a><a href="about.html">About</a><a href="join.html">Join</a></div>
-        <div><b>Support</b><a href="sponsor.html">Sponsor &amp; partner</a><a href="sponsor.html?type=volunteer#contact">Volunteer</a><a href="privacy.html">Privacy</a></div>
+        <div><b>Learn</b><a href="hub.html">Opportunities</a><a href="workshops.html">Workshops</a><a href="neuron.html">Neuron Lab</a></div>
+        <div><b>MNM</b><a href="about.html">About</a><a href="partners.html">Official partners</a><a href="scholars.html">Professors &amp; scholars</a><a href="join.html">Join</a></div>
+        <div><b>Support</b><a href="sponsors.html">Our sponsors</a><a href="sponsor.html">Sponsor &amp; partner</a><a href="sponsor.html?type=volunteer#contact">Volunteer</a></div>
         <div><b>Community</b><a data-link="discord">Discord</a><a data-link="email">Email us</a></div>
       </nav>
     </div>
     <div class="footer-word" aria-hidden="true">MNM</div>
-
-<p class="wrap small">
-  © ${new Date().getFullYear()} MediNeuroMatics (MNM). Made by students.
-</p>
-
-<p class="wrap small">
-  MNM is fiscally sponsored by The Hack Foundation (d.b.a. Hack Club),
-  a 501(c)(3) nonprofit organization (EIN: 81-2908499).
-  Contributions made through our HCB donation page are tax-deductible
-  to the fullest extent of the law.
-</p>
+    <div class="wrap footer-bottom">
+      <span>© ${new Date().getFullYear()} MediNeuroMatics (MNM). Made by students, for students.</span>
+      <nav aria-label="Legal"><a href="privacy.html">Privacy</a><a href="partners.html">Partners</a><a href="sponsor.html#contact">Contact</a></nav>
+    </div>
+    <p class="wrap small footer-legal">MNM is fiscally sponsored by The Hack Foundation (d.b.a. Hack Club), a 501(c)(3) nonprofit organization (EIN: 81-2908499). Contributions made through our HCB donation page are tax-deductible to the fullest extent of the law.</p>
   </footer>`;
   }
 
